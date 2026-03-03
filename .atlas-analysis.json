@@ -1,0 +1,371 @@
+{
+  "projectType": "api-service",
+  "projectName": "Trieve",
+  "projectDescription": "API platform for building search, recommendations, and RAG (Retrieval Augmented Generation) experiences",
+  "theme": "aspen",
+  "primaryColor": "#a33eb5",
+  "lightColor": "#a33eb5",
+  "darkColor": "#a33eb5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "trieve-primitives",
+              "screenshots"
+            ]
+          },
+          {
+            "group": "Self Hosting",
+            "pages": [
+              "self-hosting/docker-compose",
+              "self-hosting/aws",
+              "self-hosting/gcp",
+              "self-hosting/azure"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-chunk",
+              "guides/uploading-files",
+              "guides/uploading-csv-and-jsonl-files",
+              "guides/searching-with-trieve",
+              "guides/recommending-with-trieve",
+              "guides/rag-with-trieve",
+              "guides/analytics-quickstart",
+              "guides/multi-tenency",
+              "guides/group-with-trieve",
+              "guides/using-exposed-api-keys",
+              "guides/voice-search-setup",
+              "guides/image-search-setup",
+              "guides/dataset-crawls"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/job-board",
+              "examples/ecommerce"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api-reference/auth/login",
+              "api-reference/auth/openid-connect-callback",
+              "api-reference/auth/get-me",
+              "api-reference/auth/logout",
+              "api-reference/auth/create-api-only-user"
+            ]
+          },
+          {
+            "group": "Chunk",
+            "pages": [
+              "api-reference/chunk/create-or-upsert-chunk-or-chunks",
+              "api-reference/chunk/search",
+              "api-reference/chunk/autocomplete",
+              "api-reference/chunk/get-recommended-chunks",
+              "api-reference/chunk/scroll-chunks",
+              "api-reference/chunk/count-chunks-above-threshold",
+              "api-reference/chunk/generate-suggested-queries",
+              "api-reference/chunk/rag-on-specified-chunks",
+              "api-reference/chunk/update-chunk",
+              "api-reference/chunk/update-chunk-by-tracking-id",
+              "api-reference/chunk/get-chunk-by-id",
+              "api-reference/chunk/get-chunk-by-tracking-id",
+              "api-reference/chunk/get-chunks-by-tracking-ids",
+              "api-reference/chunk/get-chunks-by-ids",
+              "api-reference/chunk/delete-chunk",
+              "api-reference/chunk/delete-chunk-by-tracking-id",
+              "api-reference/chunk/bulk-delete-chunk",
+              "api-reference/chunk/split-html-content-into-chunks"
+            ]
+          },
+          {
+            "group": "Chunk Group",
+            "pages": [
+              "api-reference/chunk-group/create-or-upsert-group-or-groups",
+              "api-reference/chunk-group/search-over-groups",
+              "api-reference/chunk-group/autocomplete-search-over-groups",
+              "api-reference/chunk-group/search-within-group",
+              "api-reference/chunk-group/get-recommended-groups",
+              "api-reference/chunk-group/add-chunk-to-group",
+              "api-reference/chunk-group/add-chunk-to-group-by-tracking-id",
+              "api-reference/chunk-group/get-groups-for-chunks",
+              "api-reference/chunk-group/get-chunks-in-group-by-tracking-id",
+              "api-reference/chunk-group/get-group-by-tracking-id",
+              "api-reference/chunk-group/update-group",
+              "api-reference/chunk-group/remove-chunk-from-group",
+              "api-reference/chunk-group/delete-group-by-tracking-id",
+              "api-reference/chunk-group/delete-group",
+              "api-reference/chunk-group/get-group",
+              "api-reference/chunk-group/get-chunks-in-group",
+              "api-reference/chunk-group/get-groups-for-dataset"
+            ]
+          },
+          {
+            "group": "File",
+            "pages": [
+              "api-reference/file/upload-file",
+              "api-reference/file/create-presigned-url-for-csv-jsonl",
+              "api-reference/file/upload-html-page",
+              "api-reference/file/get-files-for-dataset",
+              "api-reference/file/scroll-files",
+              "api-reference/file/get-file",
+              "api-reference/file/delete-file",
+              "api-reference/file/get-file-with-signed-url",
+              "api-reference/file/get-files-and-group-ids-for-dataset",
+              "api-reference/file/scroll-files-with-groups"
+            ]
+          },
+          {
+            "group": "Dataset",
+            "pages": [
+              "api-reference/dataset/create-dataset",
+              "api-reference/dataset/batch-create-datasets",
+              "api-reference/dataset/get-all-tags",
+              "api-reference/dataset/get-events-for-the-dataset",
+              "api-reference/dataset/update-dataset-by-id-or-tracking-id",
+              "api-reference/dataset/clear-dataset",
+              "api-reference/dataset/get-dataset-by-id",
+              "api-reference/dataset/get-dataset-by-tracking-id",
+              "api-reference/dataset/get-datasets-from-organization",
+              "api-reference/dataset/create-etl-job",
+              "api-reference/dataset/create-pagefind-index-for-dataset",
+              "api-reference/dataset/get-pagefind-index-url-for-dataset",
+              "api-reference/dataset/get-usage-by-dataset-id",
+              "api-reference/dataset/get-dataset-crawl-options",
+              "api-reference/dataset/delete-dataset",
+              "api-reference/dataset/delete-dataset-by-tracking-id",
+              "api-reference/dataset/clone-dataset",
+              "api-reference/dataset/get-file-and-chunk-creation-queue-lengths"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "api-reference/analytics/get-analytics",
+              "api-reference/analytics/get-all-user-events",
+              "api-reference/analytics/get-ctr-analytics",
+              "api-reference/analytics/get-rag-analytics",
+              "api-reference/analytics/get-recommendation-analytics",
+              "api-reference/analytics/get-search-analytics",
+              "api-reference/analytics/get-cluster-analytics",
+              "api-reference/analytics/get-component-analytics",
+              "api-reference/analytics/get-top-datasets",
+              "api-reference/analytics/send-user-event-data",
+              "api-reference/analytics/send-ctr-data",
+              "api-reference/analytics/rate-rag",
+              "api-reference/analytics/rate-search",
+              "api-reference/analytics/get-user-event-by-id"
+            ]
+          },
+          {
+            "group": "Topic",
+            "pages": [
+              "api-reference/topic/create-topic",
+              "api-reference/topic/clone-topic",
+              "api-reference/topic/update-topic",
+              "api-reference/topic/get-all-topics-for-owner-id",
+              "api-reference/topic/delete-topic"
+            ]
+          },
+          {
+            "group": "Message",
+            "pages": [
+              "api-reference/message/create-message",
+              "api-reference/message/edit-message",
+              "api-reference/message/regenerate-message",
+              "api-reference/message/get-tool-function-parameters",
+              "api-reference/message/get-a-message-by-its-id",
+              "api-reference/message/get-all-messages-for-a-given-topic",
+              "api-reference/message/edit-image",
+              "api-reference/message/generate-message-completions",
+              "api-reference/message/transcribe-audio"
+            ]
+          },
+          {
+            "group": "Crawl",
+            "pages": [
+              "api-reference/crawl/get-all-crawl-requests-for-a-dataset",
+              "api-reference/crawl/update-a-crawl-request",
+              "api-reference/crawl/create-a-new-crawl-request",
+              "api-reference/crawl/delete-a-crawl-request"
+            ]
+          },
+          {
+            "group": "Experiments",
+            "pages": [
+              "api-reference/experiment/create-experiment",
+              "api-reference/experiment/ab-test",
+              "api-reference/experiment/update-experiment",
+              "api-reference/experiment/delete-experiment",
+              "api-reference/experiment/get-experiment"
+            ]
+          },
+          {
+            "group": "Organization",
+            "pages": [
+              "api-reference/organization/create-organization",
+              "api-reference/organization/create-organization-api-key",
+              "api-reference/organization/update-all-dataset-configurations",
+              "api-reference/organization/update-organization",
+              "api-reference/organization/get-organization-api-keys",
+              "api-reference/organization/get-organization-usage",
+              "api-reference/organization/get-organization-users",
+              "api-reference/organization/get-organization",
+              "api-reference/organization/delete-organization",
+              "api-reference/organization/delete-organization-api-key"
+            ]
+          },
+          {
+            "group": "User",
+            "pages": [
+              "api-reference/user/update-user-org-role",
+              "api-reference/user/get-user-api-keys",
+              "api-reference/user/delete-user-api-key"
+            ]
+          },
+          {
+            "group": "Invitation",
+            "pages": [
+              "api-reference/invitation/send-invitation",
+              "api-reference/invitation/get-invitations",
+              "api-reference/invitation/delete-invitation"
+            ]
+          },
+          {
+            "group": "Stripe",
+            "pages": [
+              "api-reference/stripe/create-checkout-session-setup",
+              "api-reference/stripe/update-subscription-plan",
+              "api-reference/stripe/get-all-invoices",
+              "api-reference/stripe/checkout",
+              "api-reference/stripe/get-all-plans",
+              "api-reference/stripe/cancel-subscription",
+              "api-reference/stripe/estimate-bill-from-range",
+              "api-reference/stripe/get-all-usage-plans",
+              "api-reference/stripe/update-payment-method"
+            ]
+          },
+          {
+            "group": "Health & Metrics",
+            "pages": [
+              "api-reference/health/health-check",
+              "api-reference/metrics/get-prometheus-metrics"
+            ]
+          },
+          {
+            "group": "Public",
+            "pages": [
+              "api-reference/public/get-public-page",
+              "api-reference/public/send-a-shopify-user-event"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Vector Inference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "vector-inference/introduction",
+              "vector-inference/pricing",
+              "vector-inference/architecture"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "vector-inference/aws-installation",
+              "vector-inference/troubleshooting",
+              "vector-inference/upgrading"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "vector-inference/rerank",
+              "vector-inference/splade",
+              "vector-inference/dense",
+              "vector-inference/openai"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "vector-inference/embed",
+              "vector-inference/embed-all",
+              "vector-inference/embed-sparse",
+              "vector-inference/reranker",
+              "vector-inference/openai-compat",
+              "vector-inference/health-check"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SiteSearch AI",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "site-search/introduction"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "site-search/ecommerce",
+              "site-search/content-sites",
+              "site-search/youtube-channels"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Semantic and full-text search with hybrid ranking",
+    "RAG (Retrieval Augmented Generation) for conversational AI",
+    "Recommendations engine based on semantic similarity",
+    "Analytics and CTR tracking for search performance",
+    "Multi-tenancy with dataset and organization management",
+    "File upload and automatic chunking",
+    "Chunk groups for organizing related content",
+    "A/B testing and experiments framework",
+    "On-premise vector inference for low-latency embeddings",
+    "SiteSearch AI component for instant site search integration"
+  ],
+  "publicApiSurface": [
+    "POST /api/chunk - Create or upsert chunks",
+    "POST /api/chunk/search - Search chunks with hybrid ranking",
+    "POST /api/chunk/autocomplete - Autocomplete suggestions",
+    "POST /api/chunk/recommend - Get recommended chunks",
+    "POST /api/chunk/generate - Generate suggested queries",
+    "POST /api/chunk_group - Create or upsert chunk groups",
+    "POST /api/chunk_group/search - Search across groups",
+    "POST /api/file - Upload files for automatic processing",
+    "POST /api/dataset - Create and manage datasets",
+    "GET /api/dataset/analytics - Get analytics data",
+    "POST /api/message - RAG chat message creation",
+    "POST /api/topic - Manage conversation topics",
+    "POST /api/analytics/search - Send search analytics",
+    "POST /api/analytics/ctr - Track click-through rates",
+    "POST /api/organization - Manage organizations",
+    "POST /api/crawl - Create website crawl requests",
+    "POST /api/experiment - Create A/B test experiments"
+  ]
+}
